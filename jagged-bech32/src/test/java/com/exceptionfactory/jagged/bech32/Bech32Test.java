@@ -59,6 +59,18 @@ class Bech32Test {
     }
 
     @Test
+    void testVectorLongValid() {
+        final String longVector = "long1%s0pu8s7qfcsvr0".formatted("0pu8s7rc".repeat(204));
+        assertValid(longVector);
+    }
+
+    @Test
+    void testVectorMaximumDataLengthValid() {
+        final String maximumDataLengthVector = "long1%s7v9r9m".formatted("0pu8s7rc".repeat(512));
+        assertValid(maximumDataLengthVector);
+    }
+
+    @Test
     void testVectorLowerCaseShortValid() {
         assertValid("abcdef1qpzry9x8gf2tvdw0s3jn54khce6mua7lmqqqxw");
     }

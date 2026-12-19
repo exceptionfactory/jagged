@@ -59,7 +59,7 @@ class SharedCoder {
 
     private static final int MAXIMUM_HUMAN_READABLE_PART_LENGTH = 83;
 
-    private static final int MAXIMUM_DATA_LENGTH = 256;
+    private static final int MAXIMUM_DATA_LENGTH = 4096;
 
     /**
      * Get Human-Readable Part validated for printable US-ASCII characters
